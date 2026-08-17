@@ -1,0 +1,16 @@
+# Common ID/reference test values for manual supplementation of automated fuzzing.
+# One value per line. Lines starting with # are ignored.
+
+0
+1
+-1
+00000000-0000-0000-0000-000000000000
+ffffffff-ffff-ffff-ffff-ffffffffffff
+null
+undefined
+true
+false
+../1
+%00
+admin
+test

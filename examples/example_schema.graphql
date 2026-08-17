@@ -1,0 +1,21 @@
+# Sanitized example schema — a generic booking platform.
+# Used by examples/sample_run.md to demonstrate tool output without naming real targets.
+
+type Booking {
+  id: ID!
+  userId: ID!
+  destination: String!
+  status: String!
+}
+
+type User {
+  id: ID!
+  email: String!
+  name: String!
+}
+
+type Query {
+  booking(id: ID!): Booking
+  bookingsByUser(userId: ID!): [Booking!]!
+  user(id: ID!): User
+}

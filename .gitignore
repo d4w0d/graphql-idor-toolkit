@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.env
+
+# scan output — never commit real target data or tokens
+output/
+*.log
+
+.vscode/
+.idea/
+.DS_Store
